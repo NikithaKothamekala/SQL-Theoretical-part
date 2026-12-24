@@ -1,0 +1,320 @@
+Niks! ❤️ Here are your Day 1 notes, organised for direct copying into GitHub.
+
+DAY 01 COMPLETED
+
+# 📚 DAY 01 — INTRODUCTION TO DBMS
+
+**SQL Master Journey | Beginner to Advanced**
+
+---
+
+## 1. What is Data?
+
+Data means raw facts and information about something.
+
+Examples:
+
+- Student name
+- Age
+- Roll number
+- Marks
+- Phone number
+
+Example:
+
+| Name  | Age | Marks |
+| ----- | --- | ----- |
+| Nik   | 20  | 90    |
+| Rahul | 21  | 85    |
+| Priya | 20  | 95    |
+
+**Remember:** Data = Individual pieces of information.
+
+---
+
+## 2. What is a Database?
+
+A database is an organised collection of related data that can be easily accessed, managed and updated.
+
+**Real-life examples:**
+
+- Instagram stores user accounts, posts and comments.
+- Amazon stores products, customers and orders.
+- Banks store customer and transaction information.
+- Colleges store student records and examination results.
+
+**Remember:** Database = Organised collection of data.
+
+---
+
+## 3. What is DBMS?
+
+**DBMS = Database Management System**
+
+DBMS is software used to create, store, retrieve, update and manage data in a database.
+
+In simple words, DBMS is software that manages databases.
+
+### Examples of DBMS software
+
+1. MySQL
+2. Oracle Database
+3. Microsoft SQL Server
+4. PostgreSQL
+
+### How DBMS works
+
+User → DBMS → Database
+
+Example:
+
+1. User requests to save student marks.
+2. DBMS processes the request.
+3. Database stores the information.
+
+---
+
+## 4. Why Do We Need DBMS?
+
+### Advantages of DBMS
+
+**1. Reduces Data Redundancy**
+
+Redundancy means unnecessary duplication of data.
+
+DBMS helps reduce repeated data.
+
+**2. Data Security**
+
+Protects information from unauthorised access.
+
+**3. Data Sharing**
+
+Allows multiple authorised users to access data.
+
+**4. Data Consistency**
+
+Helps maintain correct and consistent information.
+
+**5. Backup and Recovery**
+
+Helps restore data after system failure using backups.
+
+**6. Easy Data Access**
+
+Makes searching and retrieving information easier.
+
+**Memory Trick: R S S C B A**
+
+- Redundancy reduction
+- Security
+- Sharing
+- Consistency
+- Backup
+- Access
+
+---
+
+## 5. Types of DBMS
+
+There are four commonly taught types based on data models.
+
+### A. Hierarchical DBMS
+
+- Organises data in a tree structure.
+- One parent can have multiple children.
+- Example: College → Department → Students.
+
+**Remember:** Hierarchical = Tree structure.
+
+### B. Network DBMS
+
+- Organises data like a network.
+- Records can have multiple relationships.
+- Example: Students and clubs with many-to-many relationships.
+
+**Remember:** Network = Many connections.
+
+### C. Relational DBMS (RDBMS)
+
+- Stores data in tables.
+- Tables contain rows and columns.
+- Tables can be related using keys.
+- Examples: MySQL, Oracle, PostgreSQL.
+
+**Remember:** Relational = Tables.
+
+### D. Object-Oriented DBMS
+
+- Stores data in the form of objects.
+- Objects can contain data and related operations.
+- Similar to object-oriented programming.
+
+**Remember:** Object-oriented = Objects.
+
+---
+
+## 6. Difference Between DBMS and RDBMS
+
+| DBMS                                     | RDBMS                                 |
+| ---------------------------------------- | ------------------------------------- |
+| Database Management System               | Relational Database Management System |
+| General database management system       | Uses relational data model            |
+| May use different data models            | Organises data into related tables    |
+| Relational constraints are not universal | Supports relational constraints       |
+| Example: Hierarchical DBMS               | Examples: MySQL, Oracle               |
+
+**Important:** RDBMS is a type of DBMS.
+
+---
+
+## 7. What is a Table, Row and Column?
+
+Consider the Students table:
+
+| id  | name  | age | marks |
+| --- | ----- | --- | ----- |
+| 101 | Nik   | 20  | 90    |
+| 102 | Rahul | 21  | 85    |
+| 103 | Priya | 20  | 95    |
+
+### Table
+
+The complete collection of records.
+
+Example: Students.
+
+### Row
+
+One complete record in a table.
+
+Example: 101, Nik, 20, 90.
+
+### Column
+
+One particular type of information.
+
+Examples: id, name, age, marks.
+
+**Memory Trick:**
+
+- Table = Full classroom.
+- Row = One student.
+- Column = One type of student information.
+
+---
+
+## 8. What is SQL?
+
+**SQL = Structured Query Language**
+
+SQL is a language used to communicate with relational databases.
+
+Example:
+
+```
+SELECT * FROM Students;
+```
+
+Meaning: Retrieve all records from the Students table.
+
+### SQL vs DBMS
+
+| SQL                                | DBMS                     |
+| ---------------------------------- | ------------------------ |
+| Language                           | Software                 |
+| Used to communicate with databases | Used to manage databases |
+| Example: SELECT                    | Example: MySQL           |
+
+**Important:** SQL is a language. MySQL is database management software.
+
+---
+
+## 9. Types of SQL Commands
+
+SQL commands are commonly divided into five categories.
+
+| Category | Full Form                    | Purpose                    | Commands                      |
+| -------- | ---------------------------- | -------------------------- | ----------------------------- |
+| DDL      | Data Definition Language     | Defines database structure | CREATE, ALTER, DROP, TRUNCATE |
+| DML      | Data Manipulation Language   | Changes data               | INSERT, UPDATE, DELETE        |
+| DQL      | Data Query Language          | Retrieves data             | SELECT                        |
+| DCL      | Data Control Language        | Controls permissions       | GRANT, REVOKE                 |
+| TCL      | Transaction Control Language | Controls transactions      | COMMIT, ROLLBACK              |
+
+### Easy Explanation
+
+- DDL = Creates or changes structure.
+- DML = Adds, changes or deletes data.
+- DQL = Retrieves data.
+- DCL = Manages permissions.
+- TCL = Manages transactions.
+
+---
+
+## 10. Important Interview Questions
+
+**Q1. What is DBMS?**
+
+DBMS is software used to create, store, retrieve, update and manage data in a database.
+
+**Q2. What is a database?**
+
+A database is an organised collection of related data.
+
+**Q3. What is SQL?**
+
+SQL stands for Structured Query Language. It is used to communicate with relational databases.
+
+**Q4. Give four examples of DBMS software.**
+
+MySQL, Oracle Database, Microsoft SQL Server and PostgreSQL.
+
+**Q5. What is data redundancy?**
+
+Data redundancy means unnecessary duplication of data.
+
+**Q6. What is RDBMS?**
+
+RDBMS stands for Relational Database Management System. It stores data in related tables.
+
+**Q7. What is the difference between a row and a column?**
+
+A row represents one complete record, while a column represents one type of information.
+
+**Q8. What are the five categories of SQL commands?**
+
+DDL, DML, DQL, DCL and TCL.
+
+---
+
+## 11. Quick Revision
+
+| Term     | Meaning                         |
+| -------- | ------------------------------- |
+| Data     | Raw facts and information       |
+| Database | Organised collection of data    |
+| DBMS     | Software that manages databases |
+| RDBMS    | DBMS based on relational tables |
+| SQL      | Structured Query Language       |
+| Table    | Collection of records           |
+| Row      | One complete record             |
+| Column   | One type of information         |
+
+---
+
+## 🎯 Day 01 Completion
+
+**Topic:** Introduction to DBMS
+
+**Status:** COMPLETED ✅
+
+**Mini-Test Score:** 5/5 ⭐
+
+**Next Topic:** Day 02 — Database Models and DBMS Architecture.
+
+Keep learning. Build strong concepts before solving advanced SQL problems! 🚀
+
+**GitHub file name:** `Day-01-DBMS-Introduction.md`
+
+Niks, save this as your first Markdown file in your `SQL-MASTER-JOURNEY` repository. ❤️
