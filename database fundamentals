@@ -1,0 +1,320 @@
+# DAY 02 — DATABASE FUNDAMENTALS
+
+## Topics Covered
+1. Database, Tables, Records and Fields
+2. Database Models
+3. DBMS Architecture
+4. Schema and Instance
+5. Data Independence
+6. Three-Schema Architecture
+
+---
+
+# 1. Database, Tables, Records and Fields
+
+### Database
+A database is an organised collection of related data stored electronically.
+
+Example: CollegeDB.
+
+### Table
+A table stores related data in rows and columns.
+
+Example: Students table.
+
+### Record
+A record is one complete row in a table. It contains information about one entry.
+
+### Field
+A field represents one attribute or column in a table.
+
+Example:
+
+| ID | Name | Age | Branch |
+|---|---|---|---|
+| 101 | Rahul | 20 | CSE |
+| 102 | Priya | 21 | IT |
+
+- Database = Collection of data.
+- Table = Rows and columns.
+- Record = Row.
+- Field = Column.
+
+---
+
+# 2. Database Models
+
+A database model defines how data is organised and represented.
+
+## A. Hierarchical Model
+- Organises data in a tree-like structure.
+- Uses parent-child relationships.
+- One parent can have multiple children.
+- Each child generally has only one parent.
+
+Memory trick: Hierarchical = Tree.
+
+## B. Network Model
+- Organises data as interconnected records.
+- Supports multiple relationships.
+- One child can have multiple parents.
+
+Memory trick: Network = Connections.
+
+## C. Relational Model
+- Stores data in tables.
+- Tables contain rows and columns.
+- Tables can be connected using relationships and keys.
+
+Examples:
+- MySQL
+- Oracle Database
+- PostgreSQL
+- Microsoft SQL Server
+
+Memory trick: Relational = Tables.
+
+## D. Object-Oriented Model
+- Stores data in the form of objects.
+- Objects contain attributes and methods.
+- Similar to object-oriented programming.
+
+Memory trick: Object-oriented = Objects.
+
+### Quick Comparison
+
+| Model | Structure |
+|---|---|
+| Hierarchical | Tree |
+| Network | Connected records |
+| Relational | Tables |
+| Object-oriented | Objects |
+
+---
+
+# 3. DBMS Architecture
+
+DBMS architecture describes how users interact with a database and how requests are processed.
+
+## A. One-Tier Architecture
+- User directly accesses the database.
+- Everything happens on the same system.
+- Example: Direct local database work.
+
+Memory trick: One-tier = One system.
+
+## B. Two-Tier Architecture
+- Contains two main layers: Client and Database Server.
+- Client directly communicates with the database server.
+- Example: A desktop application connected to a database server.
+
+Memory trick: Two-tier = Client ↔ Database.
+
+## C. Three-Tier Architecture
+Contains three layers:
+
+### 1. Presentation Layer
+- User-facing part of the application.
+- Displays pages, forms and buttons.
+- Example: Login page.
+
+### 2. Application Layer
+- Contains business logic.
+- Processes requests.
+- Example: Validating login credentials.
+
+### 3. Database Layer
+- Stores and manages actual data.
+- Example: Student records and marks.
+
+Memory trick:
+- Presentation = What users see.
+- Application = What the system does.
+- Database = Where data is stored.
+
+### Comparison
+
+| Architecture | Layers |
+|---|---|
+| One-Tier | One |
+| Two-Tier | Client, Database Server |
+| Three-Tier | Presentation, Application, Database |
+
+---
+
+# 4. Database Schema and Instance
+
+## Schema
+A schema is the overall structure or design of a database.
+
+It defines:
+- Tables
+- Columns
+- Data types
+- Relationships
+- Constraints
+
+Example:
+
+| Column | Data Type |
+|---|---|
+| student_id | INT |
+| name | VARCHAR |
+| age | INT |
+
+This table design is the schema.
+
+Memory trick: Schema = Structure.
+
+## Instance
+An instance is the actual data stored in a database at a particular moment.
+
+Example:
+
+| student_id | name | age |
+|---|---|---|
+| 101 | Rahul | 20 |
+| 102 | Priya | 21 |
+
+These actual records form the database instance.
+
+Memory trick: Instance = Actual Information.
+
+### Schema vs Instance
+
+| Schema | Instance |
+|---|---|
+| Database design | Actual data |
+| Changes rarely | Changes frequently |
+| Defines structure | Shows stored information |
+
+---
+
+# 5. Data Independence
+
+Data independence is the ability to change a database at one level without affecting the next higher level.
+
+There are two main types.
+
+## A. Physical Data Independence
+Changing the physical storage of data without changing the logical database structure.
+
+Examples:
+- Changing file organisation.
+- Changing storage methods.
+- Creating or removing indexes.
+
+Memory trick: Physical = Storage changes.
+
+## B. Logical Data Independence
+Changing the logical database structure without requiring changes to external views or application programs.
+
+Examples:
+- Adding a column.
+- Adding a table.
+- Modifying relationships.
+
+Memory trick: Logical = Database structure changes.
+
+### Comparison
+
+| Physical Independence | Logical Independence |
+|---|---|
+| Changes physical storage | Changes logical structure |
+| Conceptual structure remains unaffected | External views should remain unaffected |
+| Generally easier to achieve | Generally harder to achieve |
+
+---
+
+# 6. Three-Schema Architecture
+
+Three-Schema Architecture divides a database into three levels.
+
+## A. External Level (View Level)
+- Highest level.
+- Shows users the data they need.
+- Different users can have different views.
+
+Example:
+- Student sees marks and attendance.
+- Accountant sees fee details.
+
+Memory trick: External = What users see.
+
+## B. Conceptual Level (Logical Level)
+- Describes the overall logical structure.
+- Defines tables, columns, relationships and constraints.
+- Does not focus on physical storage details.
+
+Memory trick: Conceptual = Overall structure.
+
+## C. Internal Level (Physical Level)
+- Lowest level.
+- Describes how data is physically stored.
+- Deals with files, indexes, storage blocks and access methods.
+
+Memory trick: Internal = How data is stored.
+
+### Comparison
+
+| Level | Also called | Purpose |
+|---|---|---|
+| External | View Level | User-specific views |
+| Conceptual | Logical Level | Overall database structure |
+| Internal | Physical Level | Physical storage |
+
+## Relationship with Data Independence
+
+### Physical Data Independence
+Changes at the Internal Level should not affect the Conceptual Level.
+
+### Logical Data Independence
+Changes at the Conceptual Level should not affect External Views.
+
+---
+
+# IMPORTANT QUICK REVISION
+
+1. Database = Organised collection of data.
+2. Table = Rows and columns.
+3. Record = Row.
+4. Field = Column.
+5. Hierarchical Model = Tree.
+6. Network Model = Connected records.
+7. Relational Model = Tables.
+8. Object-Oriented Model = Objects.
+9. One-Tier = One system.
+10. Two-Tier = Client and Database Server.
+11. Three-Tier = Presentation, Application and Database.
+12. Schema = Database structure.
+13. Instance = Actual data at a particular time.
+14. Physical Data Independence = Storage changes.
+15. Logical Data Independence = Logical structure changes.
+16. External Level = View.
+17. Conceptual Level = Logical structure.
+18. Internal Level = Physical storage.
+
+---
+
+# INTERVIEW PRACTICE QUESTIONS
+
+1. Define a database.
+2. What is the difference between a record and a field?
+3. Explain the four database models.
+4. What is the difference between two-tier and three-tier architecture?
+5. What is a database schema?
+6. What is a database instance?
+7. Differentiate between schema and instance.
+8. Define data independence.
+9. Explain physical data independence.
+10. Explain logical data independence.
+11. What are the three levels of three-schema architecture?
+12. Differentiate between external, conceptual and internal levels.
+13. Which type of data independence is harder to achieve?
+14. How are physical and logical data independence related to three-schema architecture?
+
+---
+
+**DAY 02 COMPLETED!**
+
+Keep practising and revise these concepts before moving to SQL query writing.
